@@ -1,0 +1,12 @@
+## Interface: 30300
+## Title: Masque: Bartender4
+## Notes: Masque support for Bartender4 (3.3.5)
+## Author: You
+## Dependencies: Masque, Bartender4
+
+
+#@no-lib-strip@
+libs\LibStub\LibStub.lua
+#@end-no-lib-strip@
+
+Masque_Bartender4.lua
